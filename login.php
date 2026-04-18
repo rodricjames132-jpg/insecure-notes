@@ -51,7 +51,7 @@ body{
     width:350px;
     padding:30px;
     border-radius:15px;
-    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    box-shadow:0 10px 25px rgba(242, 70, 70, 0.2);
 }
 
 h2{
@@ -63,7 +63,7 @@ input{
     width:100%;
     padding:12px;
     margin:8px 0;
-    border:1px solid #ccc;
+    border:1px solid #784d4d;
     border-radius:8px;
 }
 
@@ -98,7 +98,7 @@ button:hover{
 <body>
 
 <div class="card">
-    <h2>🔐 Iniciar Sesión</h2>
+    <h2> Iniciar Sesión</h2>
 
     <?php if($mensaje!=""){ ?>
         <div class="error"><?php echo $mensaje; ?></div>

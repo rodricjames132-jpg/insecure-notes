@@ -13,11 +13,11 @@ session_start();
 $host = "localhost";
 $dbname = "insecure_notes";
 $user = "postgres";
-$pass = "M@uren888";
+$pass = "admin";
 
 $conn = pg_connect("host=$host dbname=$dbname user=$user password=$pass");
 
 if (!$conn) {
     die("Error de conexión");
 }
-?>
+?>s

@@ -42,7 +42,7 @@ body{
     width:380px;
     padding:35px;
     border-radius:22px;
-    box-shadow:0 10px 30px rgba(139,92,246,0.18);
+    box-shadow:0 10px 30px rgba(251, 249, 255, 0.18);
     border:1px solid #ede9fe;
 }
 
